@@ -1,0 +1,6 @@
+{
+  "name": "Eva Fragrances",
+  "description": "A premium interactive 3D luxury perfume website showcasing the Eva fragrance collection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
